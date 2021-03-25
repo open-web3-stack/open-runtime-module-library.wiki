@@ -9,4 +9,4 @@ When we are building Laminar - synthetic asset & margin trading chain, and Acala
 
 So we did the work to abstract and generalize all these common goodies, and now open it up to share with the wider communities to use, change and build upon. 
 
-- Check out [the Step-by-Step guide](./xtokens.md) for making XCM cross-chain fungible asset transfer available on your parachain
+- Check out [the Step-by-Step guide](https://github.com/open-web3-stack/open-runtime-module-library/wiki/xtokens) for making XCM cross-chain fungible asset transfer available on your parachain
